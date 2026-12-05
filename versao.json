@@ -1,5 +1,5 @@
 {
-  "versao": "v2026.12.05.0800",
-  "notas": "Logs nativos, fluxos NetFlow/IPFIX/sFlow e aviso de versão; MCP MK-Auth preservado",
+  "versao": "v2026.12.05.0815",
+  "notas": "Recursos do servidor no Dashboard; logs nativos, fluxos e MCP MK-Auth preservado",
   "data": "2026-12-05"
 }
